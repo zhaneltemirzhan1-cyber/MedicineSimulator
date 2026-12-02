@@ -49,6 +49,14 @@ bun run dev
 - [Начальный бэклог](docs/lz2/INITIAL-BACKLOG.md)
 - [Правила работы команды](docs/lz2/WORKFLOW.md)
 
+## Лабораторные ЛЗ 1–7 (релиз v0.1.0)
+
+Индекс: [docs/README.md](docs/README.md) — [ЛЗ 1](docs/lz1/README.md), [ЛЗ 3](docs/lz3/BUSINESS-CASE.md), [ЛЗ 4](docs/lz4/USER-STORIES.md), [ЛЗ 5](docs/lz5/WBS.md), [ЛЗ 6](docs/lz6/README.md), [ЛЗ 7](docs/lz7/README.md).
+
+## Лабораторные ЛЗ 8–14 (релиз v0.2.0)
+
+[ЛЗ 8](docs/lz8/README.md), [ЛЗ 9](docs/lz9/README.md), [ЛЗ 10](docs/lz10/README.md), [ЛЗ 11](docs/lz11/README.md), [ЛЗ 12](docs/lz12/README.md), [ЛЗ 13](docs/lz13/README.md), [ЛЗ 14](docs/lz14/README.md).
+
 ## Документация
 
 Полное описание архитектуры, API, модели данных и развертывания находится в [техническом задании](TECHNICAL_SPECIFICATION.md).

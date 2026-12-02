@@ -40,6 +40,8 @@ jobs:
 
       - name: Generate Prisma client
         working-directory: backend
+        env:
+          DATABASE_URL: "postgresql://superuser:superpassword@localhost:5432/medsim_test?schema=public"
         run: bunx prisma generate
 
       - name: Run migrations

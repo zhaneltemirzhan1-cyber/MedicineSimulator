@@ -1,0 +1,22 @@
+name: Weekly PM report
+
+on:
+  schedule:
+    - cron: "0 4 * * 5"   # пятница, 09:00 по Астане
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/pm/weekly_report.py --days 7 | tee report.md
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-report
+          path: report.md
