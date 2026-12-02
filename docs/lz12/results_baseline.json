@@ -1,0 +1,17 @@
+{
+ "mode": "baseline",
+ "model": null,
+ "accuracy": 0.9333333333333333,
+ "errors": [
+  {
+   "id": 29,
+   "expected": "gastroenterology",
+   "got": "surgery"
+  },
+  {
+   "id": 30,
+   "expected": "gastroenterology",
+   "got": "dermatology"
+  }
+ ]
+}
