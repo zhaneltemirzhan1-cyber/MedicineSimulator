@@ -1,0 +1,19 @@
+# Мониторинг доступности MedSim (ЛЗ 11, NFR-04). Запуск:
+#   docker compose -f docker-compose.monitoring.yml up -d
+# Интерфейс: http://localhost:3001 (при первом входе создайте администратора).
+# API MedSim на хосте (порт 8080) доступен из контейнера как host.docker.internal.
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    container_name: medsim-uptime-kuma
+    restart: unless-stopped
+    ports:
+      - "${KUMA_PORT:-3001}:3001"
+    volumes:
+      - kuma-data:/app/data
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    # healthcheck берется из самого образа (node extra/healthcheck.js)
+
+volumes:
+  kuma-data:
